@@ -1,0 +1,65 @@
+body {
+    background-image: url(https://www.foodiesfeed.com/wp-content/uploads/ff-images/2025/01/colorful-bowl-of-deliciousness-with-fried-egg.png);
+h1 {
+    text-decoration: none;
+    color: orangered;
+    font-size: large;
+    font-weight: bold;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    background-color: orangered;
+
+}
+
+nav li {
+    margin: 15px;
+    
+}
+
+nav li a {
+    text-decoration: none;
+    color: black;
+    
+}
+
+nav li a:hover {
+    background-color: orange;
+    color: blue;
+}
+
+footer {
+    color: white;
+    background-color: orangered;
+    height: 310px;
+}
+
+.social_icon {
+    height: 30px;
+    width: 30px;
+
+}
+
+.offers {
+    display: flex;
+    margin: 15px;
+    justify-content: center;
+}
+
+.offers img {
+    display: flex;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.offers a {
+    text-decoration: none;
+    color: orangered;
+}
+
+.social_icon:hover {
+    color: gold;
+}
