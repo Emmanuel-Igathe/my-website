@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "paradise-cuisines",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" }
+  ]
+}
